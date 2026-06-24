@@ -14,3 +14,6 @@
 2. **Instalar as dependências:** Abra o terminal na pasta do projeto e execute o comando:
    ```bash
    npm install
+3. **Executar os testes: Para abrir a interface do Cypress e rodar os testes, utilize o comando:
+   ```bash
+   npx cypress open
